@@ -1,8 +1,8 @@
-Welcome to the Blink Raster wiki!
+Welcome to the Pronto Raster wiki!
 
 # Roadmap
 
-What should be the next steps in developing Blink Raster?
+What should be the next steps in developing Pronto Raster?
 
 1. Consolidating. 
 
@@ -39,7 +39,7 @@ Padding with periodic (can be implemented in terms of mosaicking) or mirrored va
 
 8. Parallel processing
 
-In principle it should work...
+In principle this should not be too complicated to implement, because the use of subrasters makes it straightforward to split and combine operations on rasters. However, not a big priority because for many uses the bottleneck is file access, which is not parallel on most systems.
 
 9. Sparse rasters???
 
